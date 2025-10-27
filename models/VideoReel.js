@@ -3,21 +3,23 @@ const mongoose = require("mongoose");
 const videoReelSchema = new mongoose.Schema({
   title: {
     type: String,
-    required: [true, "Please enter a title"],
+    required: false, // Changed from true
   },
   description: {
     type: String,
+    required: false, // Made explicit (was already optional)
   },
   videoUrl: {
     type: String,
-    required: [true, "Please provide a video URL"],
+    required: false, // Changed from true
   },
   thumbnailUrl: {
     type: String,
+    required: false, // Made explicit (was already optional)
   },
   category: {
     type: String,
-    required: [true, "Please enter a category"],
+    required: true, // Changed from true
     enum: {
       values: [
         "youtube",
@@ -39,7 +41,7 @@ const videoReelSchema = new mongoose.Schema({
   user: {
     type: mongoose.Schema.ObjectId,
     ref: "User",
-    required: true,
+    required: false, // Changed from true
   },
   createdAt: {
     type: Date,

@@ -3,36 +3,35 @@ const mongoose = require("mongoose");
 const reviewWithoutVideoSchema = new mongoose.Schema({
   name: {
     type: String,
-    required: [true, "Please provide a name"],
+    required: false, // Changed from true
   },
   profileImage: {
-    // Changed from initials
     type: String,
-    required: [true, "Please provide profile image URL"],
+    required: false, // Changed from true
   },
   position: {
     type: String,
-    required: [true, "Please provide position/company"],
+    required: false, // Changed from true
   },
   quote: {
     type: String,
-    required: [true, "Please provide review quote"],
+    required: false, // Changed from true
   },
   views: {
     type: String,
-    required: [true, "Please provide views count"],
+    required: false, // Changed from true
   },
   subscribers: {
     type: String,
-    required: [true, "Please provide subscribers count"],
+    required: false, // Changed from true
   },
   joined: {
     type: String,
-    required: [true, "Please provide join date"],
+    required: false, // Changed from true
   },
   results: {
     type: String,
-    required: [true, "Please provide results timeline"],
+    required: false, // Changed from true
   },
   isActive: {
     type: Boolean,
