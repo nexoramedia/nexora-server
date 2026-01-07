@@ -24,7 +24,7 @@ const videoReelSchema = new mongoose.Schema({
       values: [
         "youtube",
         "shorts",
-        "saas",
+        "podcasts",
         "ads-vsl",
         "introduction",
         "case-study",

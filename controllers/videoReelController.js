@@ -8,7 +8,7 @@ exports.getVideoReelsByCategory = async (req, res, next) => {
     const validCategories = [
       "youtube",
       "shorts",
-      "saas",
+      "podcasts",
       "ads-vsl",
       "introduction",
       "case-study",
@@ -17,7 +17,7 @@ exports.getVideoReelsByCategory = async (req, res, next) => {
       return res.status(400).json({
         status: "fail",
         message:
-          "Invalid category. Must be one of: youtube, shorts, saas, ads-vsl, introduction, case-study",
+          "Invalid category. Must be one of: youtube, shorts, podcasts, ads-vsl, introduction, case-study",
       });
     }
 
@@ -88,7 +88,7 @@ exports.createVideoReel = async (req, res, next) => {
     const validCategories = [
       "youtube",
       "shorts",
-      "saas",
+      "podcasts",
       "ads-vsl",
       "introduction",
       "case-study",
@@ -97,7 +97,7 @@ exports.createVideoReel = async (req, res, next) => {
       return res.status(400).json({
         status: "fail",
         message:
-          "Invalid category. Must be one of: youtube, shorts, saas, ads-vsl, introduction, case-study",
+          "Invalid category. Must be one of: youtube, shorts, podcasts, ads-vsl, introduction, case-study",
       });
     }
 
@@ -174,7 +174,7 @@ exports.updateVideoReel = async (req, res, next) => {
       const validCategories = [
         "youtube",
         "shorts",
-        "saas",
+        "podcasts",
         "ads-vsl",
         "introduction",
         "case-study",
@@ -183,7 +183,7 @@ exports.updateVideoReel = async (req, res, next) => {
         return res.status(400).json({
           status: "fail",
           message:
-            "Invalid category. Must be one of: youtube, shorts, saas, ads-vsl, introduction, case-study",
+            "Invalid category. Must be one of: youtube, shorts, podcasts, ads-vsl, introduction, case-study",
         });
       }
 
